@@ -55,6 +55,9 @@ This project uses Machine Learning to identify fraudulent credit card transactio
    ```bash
    python -m streamlit run app.py
    ```
+## 📸 Application Screenshot
+
+![Credit Card Fraud Detection Dashboard](screenshots/dashboard.png)
 
 ## 👩‍💻 Author
 **Smita Tope**
