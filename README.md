@@ -57,8 +57,7 @@ This project uses Machine Learning to identify fraudulent credit card transactio
    ```
 ## 📸 Application Screenshot
 
-![Credit Card Fraud Detection Dashboard](screenshots/dashboard.png)
-
+![Credit Card Fraud Detection Dashboard](./Screenshots/dashboard.png)
 ## 👩‍💻 Author
 **Smita Tope**
 
